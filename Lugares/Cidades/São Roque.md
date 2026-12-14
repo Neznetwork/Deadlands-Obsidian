@@ -36,6 +36,6 @@ Em 1972, São Roque enfrentou uma epidemia de varíola, controlada apenas graça
 - [[Isaque Altoé]], Jagunço contrariado da cidade, pede para Cornélio a mão de [[Amélia Nascimento]] em casamento.
 - [[Amália de Maria Varadouro]] é creditada com Clarividência após adivinhar onde se encontrava um poço d'água.
 - [[Quitéria Manico]] quer algo de um vilarejo perto que remete ao pai de Bastião.
-- Um telegrama do [[Coronel Joaquim Maneta|Coronel Rodrigues]] chara para Cornélio
+- Um telegrama do [[Coronel Joaquim Maneta|Coronel Rodrigues]] chegara para Cornélio
 - Duas casas estão em construção para a chegada de duas famílias de Romeiros que fogem da república.
 - À noite, luzes azuis saem do puxadinho da casa de [[Callum Byrne]].
